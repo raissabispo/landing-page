@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #F0D5C9;
+}
+
+.logo {
+  height: 60px;
+  width: auto;
+}
+
+header {
+
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 50px; /* espaço entre logo e menu */
+}
+
+
+/* Menu */
+nav a {
+  margin-right: 80px; /* ajusta o espaçamento entre os links */
+  text-decoration: none;
+  color: #1f2937; /* cor do texto */
+  font-weight: 500;
+}
+
+nav a:last-child {
+  margin-right: 0; /* o último link não precisa de margem */
+}
+
+nav a:hover {
+  color: #2563eb; /* azul ao passar o mouse */
+}
